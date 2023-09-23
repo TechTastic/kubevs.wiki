@@ -25,7 +25,7 @@ This event goes in the `server_scripts` folder.
 
 VS2 implements an attachment system to attach Classes to Ship. This event is fired from one such attachment specifically made to fire this event. Whenever the physics thread ticks (3 times per gametick), this event is fired. It is only fired on the server.
 
-#### _Note: This is fired from a separate thread from the gametick, so do NOT call gametick methods (ex. level.getBlockEntity(...)) within this event!_
+***Note: This is fired from a separate thread from the gametick, so do NOT call gametick methods (ex. level.getBlockEntity(...)) within this event!***
 
 ## Methods
 ### getPhysShip()
