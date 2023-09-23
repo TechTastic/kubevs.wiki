@@ -1,6 +1,6 @@
 There are current two events for KubeVS
- - [ShipLoadEvent](https://github.com/TechTastic/kubevs/wiki/_new#shiploadevent)
- - [ApplyForcesEvent](https://github.com/TechTastic/kubevs/wiki/_new#applyforcesevent)
+ - [ShipLoadEvent](https://github.com/TechTastic/kubevs/wiki/Events#shiploadevent)
+ - [ApplyForcesEvent](https://github.com/TechTastic/kubevs/wiki/Events#applyforcesevent)
  - - -
 # ShipLoadEvent
 This event goes in the `server_scripts` folder.
